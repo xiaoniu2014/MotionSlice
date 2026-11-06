@@ -1,4 +1,4 @@
-package com.hongw.motionphoto.conversion
+package com.hongw.motionphoto.planning
 
 object BatchPlanner {
     const val MAX_ITEMS = 30

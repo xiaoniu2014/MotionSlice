@@ -1,4 +1,4 @@
-package com.hongw.motionphoto.conversion
+package com.hongw.motionphoto.packaging
 
 import java.io.BufferedInputStream
 import java.io.BufferedOutputStream

@@ -1,4 +1,4 @@
-package com.hongw.motionphoto.conversion
+package com.hongw.motionphoto.planning
 
 import org.junit.Assert.assertEquals
 import org.junit.Test

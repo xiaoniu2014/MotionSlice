@@ -1,4 +1,4 @@
-package com.hongw.motionphoto.conversion
+package com.hongw.motionphoto.media
 
 import android.content.Context
 import android.graphics.Bitmap

@@ -1,4 +1,4 @@
-package com.hongw.motionphoto.conversion
+package com.hongw.motionphoto.media
 
 import android.content.Context
 import android.media.MediaCodec
@@ -7,6 +7,7 @@ import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
 import android.media.MediaMuxer
 import android.net.Uri
+import com.hongw.motionphoto.planning.TimeRange
 import java.io.File
 import java.nio.ByteBuffer
 import kotlin.math.max

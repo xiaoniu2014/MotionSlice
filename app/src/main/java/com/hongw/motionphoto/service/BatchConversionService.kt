@@ -1,4 +1,4 @@
-package com.hongw.motionphoto.conversion
+package com.hongw.motionphoto.service
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -8,7 +8,13 @@ import android.app.Service
 import android.content.Intent
 import android.net.Uri
 import android.os.IBinder
-import com.hongw.motionphoto.MainActivity
+import com.hongw.motionphoto.media.ClipMuxer
+import com.hongw.motionphoto.media.CoverProcessor
+import com.hongw.motionphoto.media.MediaStoreSaver
+import com.hongw.motionphoto.packaging.MotionPhotoPackager
+import com.hongw.motionphoto.planning.BatchPlanner
+import com.hongw.motionphoto.planning.TimeRange
+import com.hongw.motionphoto.ui.MainActivity
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

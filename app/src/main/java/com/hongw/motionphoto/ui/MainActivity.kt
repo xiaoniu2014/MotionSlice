@@ -1,4 +1,4 @@
-package com.hongw.motionphoto
+package com.hongw.motionphoto.ui
 
 import android.Manifest
 import android.app.Activity
@@ -29,13 +29,14 @@ import android.widget.ScrollView
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
-import com.hongw.motionphoto.conversion.ClipMuxer
-import com.hongw.motionphoto.conversion.BatchConversionService
-import com.hongw.motionphoto.conversion.BatchPlanner
-import com.hongw.motionphoto.conversion.ConversionService
-import com.hongw.motionphoto.conversion.ConversionSnapshot
-import com.hongw.motionphoto.conversion.ConversionState
-import com.hongw.motionphoto.conversion.VideoInfo
+import com.hongw.motionphoto.R
+import com.hongw.motionphoto.media.ClipMuxer
+import com.hongw.motionphoto.media.VideoInfo
+import com.hongw.motionphoto.planning.BatchPlanner
+import com.hongw.motionphoto.service.BatchConversionService
+import com.hongw.motionphoto.service.ConversionService
+import com.hongw.motionphoto.service.ConversionSnapshot
+import com.hongw.motionphoto.service.ConversionState
 import java.util.Locale
 import java.util.concurrent.Executors
 import kotlin.math.ceil

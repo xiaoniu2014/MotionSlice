@@ -11,7 +11,7 @@
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.MainActivity"
             android:exported="true"
             android:screenOrientation="portrait">
             <intent-filter>
@@ -20,11 +20,11 @@
             </intent-filter>
         </activity>
         <service
-            android:name=".conversion.ConversionService"
+            android:name=".service.ConversionService"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
         <service
-            android:name=".conversion.BatchConversionService"
+            android:name=".service.BatchConversionService"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
     </application>

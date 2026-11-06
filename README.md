@@ -21,12 +21,35 @@
 - 前台转换通知、进度、取消、逐片段失败隔离
 - MediaStore 原子写入系统相册
 
+## 项目结构
+
+```text
+MotionSlice/
+├── app/                         # Android 应用模块
+│   └── src/
+│       ├── main/
+│       │   ├── java/com/hongw/motionphoto/
+│       │   │   ├── ui/          # 页面与用户交互
+│       │   │   ├── service/     # 前台转换任务与进度状态
+│       │   │   ├── media/       # 视频读取、切片、封面和相册写入
+│       │   │   ├── packaging/   # OPPO 实况照片文件封装
+│       │   │   └── planning/    # 切片与批量转换规则
+│       │   └── res/              # Android 资源
+│       └── test/                 # 与源码包结构对应的单元测试
+├── docs/                         # 架构与维护文档
+├── tools/                        # 独立验证工具
+├── build.gradle.kts              # 根工程构建配置
+└── settings.gradle.kts           # Gradle 模块配置
+```
+
+各目录的职责和依赖方向见 [架构说明](docs/ARCHITECTURE.md)。
+
 ## 构建
 
 使用 JDK 17 和 Android SDK 34：
 
 ```bash
-gradle testDebugUnitTest assembleDebug
+./gradlew testDebugUnitTest lintDebug assembleDebug
 ```
 
 调试 APK 位于：
